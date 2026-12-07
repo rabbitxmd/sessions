@@ -1,0 +1,27 @@
+{
+  "name": "whatsapp-pair",
+  "description": "WhatsApp pair code and QR session generator. Stores the session on your API.",
+  "repository": "https://github.com/rabbitxmd/sessions",
+  "license": "Apache-2.0",
+  "keywords": [
+    "whatsapp",
+    "pair-code",
+    "qr",
+    "session"
+  ],
+  "env": {
+    "SESSION_API_URLS": {
+      "description": "API base URLs, comma separated. The first is primary, the rest are backups. Leave empty to use the built-in ones.",
+      "required": false
+    },
+    "STORAGE_TOKEN": {
+      "description": "Bearer token. Only needed if your API asks for one.",
+      "required": false
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ]
+}

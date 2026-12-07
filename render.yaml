@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: whatsapp-pair
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: SESSION_API_URLS
+        sync: false
+      - key: STORAGE_TOKEN
+        sync: false
